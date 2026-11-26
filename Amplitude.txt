@@ -1,0 +1,22 @@
+No processo de amplitude encoding, a quantidade de features do sistema pode ser representada por log2(x) quibits, com x sendo a quantidade total de features que caracterizam a informação do sistema.
+
+Ex. vetor de entrada para um sinal com 8 features; nesse processo de encoding - transformação dos dados no estado clássico para o estado quântico -
+usaremos 3 quibits para armazenarem toda essa informação, de tal forma que os quibits não representarão cada feature de forma individual,
+mas sim, cada feature representará uma amplitude de probabilidade associada a cada possível arranjo dos estados possíveis dos quibits. No caso do Ex.,
+temos x = [x0,...,x7] features, tendo Q0,Q1,Q2 quibits. --> podemos ter:
+
+[Q0  Q1  Q2]  --> quibits/ Estado possível de cada quibit
+ 0   0   0
+ 0   0   1
+ 0   1   0
+ 0   1   1
+ 1   0   0
+ ...
+ 1   1   1
+
+
+x0 será a amplitude de probabilidade para o estado global em que os quibits estão em Q0 = 0 ; Q1 = 0 ; Q2 = 0.
+x1 será a amplitude de probabilidade para o estado global em que os quibits estão em Q0 = 0 ; Q1 = 0 ; Q2 = 1.
+
+Com base nas portas que serão inseridas no PQC é que os quibits entregarão um vetor de números reais que representam cada uma das features.
+Essas features é que treinarão o MLP, revelando padrões de informação diferentes para cada classe.
