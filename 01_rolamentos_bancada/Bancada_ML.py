@@ -18,8 +18,8 @@ np.random.seed(42)
 #%% ==========================================
 # CAMINHOS
 # ==========================================
-PATH_AB = r"C:\Users\Arthur\Downloads\Dados da Bancada Geral\Bancada Alinhada e Balanceada Ponto I com a ponteira 1"
-PATH_DD = r"C:\Users\Arthur\Downloads\Dados da Bancada Geral\Bancada Desalinhada e Desbalanceada Ponto I"
+PATH_AB = r"C:\Users\davip\Meu Drive\Graduacao\IC_ML\CEERMA_QUANTUM_CODES\Dados_Bancada_AB_DD\Dados da Bancada Geral\Bancada Alinhada e Balanceada Ponto I com a ponteira 1"
+PATH_DD = r"C:\Users\davip\Meu Drive\Graduacao\IC_ML\CEERMA_QUANTUM_CODES\Dados_Bancada_AB_DD\Dados da Bancada Geral\Bancada Desalinhada e Desbalanceada Ponto I"
 
 # ==========================================
 # PARÂMETROS
@@ -168,3 +168,4 @@ run_experiment("AB", X_ab, y_ab)
 
 X_dd, y_dd = load_dataset(PATH_DD)
 run_experiment("DD", X_dd, y_dd)
+# %%

@@ -20,12 +20,10 @@ from scipy.stats import kruskal
 #%% ==========================================
 # CAMINHOS (AJUSTE AQUI)
 # ==========================================
-PATH_AB = r"C:\Users\Arthur\Downloads\Dados da Bancada Geral\Bancada Alinhada e Balanceada Ponto I com a ponteira 1"
-PATH_DD = r"C:\Users\Arthur\Downloads\Dados da Bancada Geral\Bancada Desalinhada e Desbalanceada Ponto I"
-RESULTS_CSV = r"C:\Users\Arthur\Desktop\CEERMA\resultados_10_rodadas.csv"
-FIGS_DIR = r"C:\Users\Arthur\Desktop\CEERMA\figs"
-os.makedirs(FIGS_DIR, exist_ok=True)
-
+PATH_AB = r"C:\Users\davip\Meu Drive\Graduacao\IC_ML\CEERMA_QUANTUM_CODES\01_rolamentos_bancada\Dados_Bancada_AB_DD\Dados da Bancada Geral\Bancada Alinhada e Balanceada Ponto I com a ponteira 1"
+PATH_DD = r"C:\Users\davip\Meu Drive\Graduacao\IC_ML\CEERMA_QUANTUM_CODES\01_rolamentos_bancada\Dados_Bancada_AB_DD\Dados da Bancada Geral\Bancada Desalinhada e Desbalanceada Ponto I"
+RESULTS_CSV = r"C:\Users\davip\Meu Drive\Graduacao\IC_ML\CEERMA_QUANTUM_CODES\01_rolamentos_bancada\resultados_davi\resultados_davi.csv"
+FIGS_DIR = r"C:\Users\davip\Meu Drive\Graduacao\IC_ML\CEERMA_QUANTUM_CODES\01_rolamentos_bancada\figuras_davi"
 
 # ==========================================
 # PARÂMETROS
